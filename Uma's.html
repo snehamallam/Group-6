@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Box Plot</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body class="chart-page">
+
+    <div class="top-bar">
+        <a href="HomePage.html" class="home-btn">← Back to Home</a>
+    </div>
+
+    <div class="header">
+        <h1 class="chart-title">Extracurricular Activities vs Exam Score</h1>
+        <p>
+            This chart compares exam score distributions based on extracurricular activities.
+            Use the hours-studied filter to compare different student study groups.
+        </p>
+    </div>
+
+    <div class="filter-container">
+        <label for="studyFilter">Filter by Hours Studied:</label>
+        <select id="studyFilter">
+            <option value="All">All</option>
+            <option value="Low">Low (0–10)</option>
+            <option value="Medium">Medium (11–20)</option>
+            <option value="High">High (21–30)</option>
+            <option value="Very High">Very High (31+)</option>
+        </select>
+    </div>
+
+    <div class="chart-wrapper">
+        <div class="card small-card">
+            <div id="chart"></div>
+        </div>
+
+        <div id="chartInsight"></div>
+    </div>
+
+    <script src="JS/Boxplot.js"></script>
+
+</body>
+</html>

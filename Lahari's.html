@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Impact of Attendance on High Exam Scores</title>
+    <link rel="stylesheet" href="Style.css" />
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body class="chart-page">
+
+    <div class="top-bar">
+        <a href="HomePage.html" class="home-btn">← Back to Home</a>
+    </div>
+
+    <div class="header">
+        <h1 class="chart-title">Impact of Attendance on Exam Performance by Attendance Level</h1>
+        <p>
+            This chart shows the percentage of students scoring 70 or above versus below 70,
+            grouped by attendance level. Use the sleep-hours filter to compare student groups.
+        </p>
+    </div>
+
+    <div class="filter-container" style="margin-bottom: 25px;">
+        <label for="sleepFilter">Filter by Sleep Hours:</label>
+        <select id="sleepFilter">
+            <option value="All">All</option>
+            <option value="4">4 hours</option>
+            <option value="5">5 hours</option>
+            <option value="6">6 hours</option>
+            <option value="7">7 hours</option>
+            <option value="8">8 hours</option>
+            <option value="9">9 hours</option>
+            <option value="10">10 hours</option>
+        </select>
+    </div>
+
+    <div class="chart-wrapper">
+        <div class="small-card" style="margin-top: 20px; margin-bottom: 30px; overflow: hidden;">
+            <div id="chart" style="padding-top: 10px; padding-bottom: 10px;"></div>
+        </div>
+
+        <div id="chartInsight"></div>
+    </div>
+
+    <script src="JS/Bar.js"></script>
+</body>
+</html>
